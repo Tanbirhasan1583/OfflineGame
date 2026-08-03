@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1785773231 source:e:\versity worksheet\graphic design-9f\offlinegame2\main.cpp
+	<GL/glut.h>
+	<cmath>
+	<ctime>
+	<cstdio>
+
